@@ -11,8 +11,6 @@ export default function Home() {
           <ClassCard key={gymClass.id} {...gymClass} />
         ))}
       </div>
-      <h1 className="text-3xl font-bold">Мои записи</h1>
-      <MyBookings/>
     </main>
   );
 }
