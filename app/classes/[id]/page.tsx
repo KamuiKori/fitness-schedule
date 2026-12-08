@@ -19,14 +19,14 @@ export default async function ClassPage({
   }
   else{
     return(
-        <div>
-            <h2 className="text-lg font-semibold">{gymClass.title}</h2>
-            <p className="mt-2 text-sm text-gray-600">Тренер: {gymClass.trainer}</p>
-            <p className="text-sm text-gray-600">Время: {gymClass.time}</p>
-            <p className="text-sm text-gray-600">Свободные места: {gymClass.spots}</p>
-            <p className="text-sm text-gray-600">Уровень: {gymClass.level}</p>
-            <BookButton id={gymClass.id}/>
-        </div>
+        <main className="mx-auto w-full max-w-5xl px-6 py-8">
+          <h1 className="text-3xl font-bold">{gymClass.title}</h1>
+          <p className="mt-2 text-sm text-gray-600">Тренер: {gymClass.trainer}</p>
+          <p className="text-sm text-gray-600">Время: {gymClass.time}</p>
+          <p className="text-sm text-gray-600">Свободные места: {gymClass.spots}</p>
+          <p className="text-sm text-gray-600">Уровень: {gymClass.level}</p>
+          <BookButton id={gymClass.id} />
+        </main>
     )
   }
 }
