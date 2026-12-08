@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Link from "next/link";
+import StoreHydration from "./components/StoreHydration";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <StoreHydration/>
           <header className="flex gap-6 border-b border-gray-200 bg-white px-6 py-4">
             <Link href="/" className="text-sm font-medium text-gray-700 hover:text-black">Расписание</Link>
             <Link href="/profile" className="text-sm font-medium text-gray-700 hover:text-black">Мои записи</Link>
