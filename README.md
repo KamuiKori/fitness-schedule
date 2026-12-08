@@ -24,6 +24,12 @@ npm run dev
 
 Приложение откроется на http://localhost:3000.
 
+## Тесты
+
+```bash
+npm test
+```
+
 ## Структура
 
 - `app/page.tsx` — расписание
